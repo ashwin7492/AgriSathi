@@ -1,0 +1,12 @@
+node_modules/
+.env
+.DS_Store
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+results/*
+!results/.gitkeep
+__pycache__/
+.venv/
+*.pyc

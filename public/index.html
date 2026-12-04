@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AgriSathi — Farm Knowledge Assistant</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header class="nav"><a class="brand" href="/"><span class="leaf">✳</span><span>AgriSathi<small>FARM KNOWLEDGE, WITH EVIDENCE</small></span></a><div id="health" class="health">Checking local AI…</div></header>
+<main>
+<section class="hero"><div class="eyebrow">LOCAL-FIRST AGRICULTURE ASSISTANT</div><h1>Better farming starts<br><em>with better answers.</em></h1><p>Ask in Hindi, English, or Roman Hindi. AgriSathi interprets the question, searches your local agriculture documents, and answers only when it finds supporting evidence.</p></section>
+<section class="layout">
+<div class="card ask"><div class="card-title"><span>01 / ASK</span><h2>What do you want to know?</h2></div>
+<label for="question">Farmer question</label><textarea id="question" rows="5" placeholder="Jaise: gehun ke patte peele ho rahe hain, kya karu?"></textarea>
+<div class="language"><label for="language">Answer language</label><select id="language"><option>Same as question</option><option>Hindi</option><option>English</option><option>Gujarati</option><option>Marathi</option></select></div>
+<div class="buttons"><button id="understand" class="btn light">Understand query</button><button id="answer" class="btn primary">Get source-based answer <b>→</b></button></div>
+<p class="micro">Runs through your local Ollama model. No paid cloud AI API.</p></div>
+<div class="card results"><div class="card-title"><span>02 / INTERPRETATION</span><h2>Structured query</h2></div><div id="intent" class="placeholder">Crop, category and specific entity will appear here.</div>
+<div class="separator"></div><div class="card-title answer-title"><span>03 / RESPONSE</span><h2>Evidence-based answer</h2><span id="answerState" class="state">WAITING</span></div><div id="response" class="placeholder">The answer and its source files will appear here. If evidence is missing, the assistant should abstain.</div><div id="sources" class="sources"></div></div>
+</section>
+<section class="safety"><b>Safety boundary</b><p>This is a development prototype, not a certified farm advisory service. Never rely on it for pesticide doses, restricted chemicals, medical/veterinary advice or financial decisions. Use current official guidance and a verified KVK/Kisan Call Centre contact.</p></section>
+</main><footer>AgriSathi · Small Language Models — Agriculture project</footer><script src="/app.js"></script>
+</body></html>

@@ -1,0 +1,8 @@
+This is an instruction placeholder, not an agricultural source and not farm advice.
+Add verified official source material as .txt files in this directory:
+- State Agricultural University Package of Practices
+- ICAR / KVK advisories
+- Government scheme documents
+
+For every source, record title, URL, download date and licence/terms in your report.
+Do not include unsupported pesticide doses or obsolete/restricted chemical advice.
